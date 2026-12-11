@@ -242,4 +242,4 @@ All of these are printed live: `[Profile:...]` lines give per-stage timings for 
 
 **Pulkit Prajapati**, Embedded Systems Engineer (embedded Linux, firmware, PCB and edge vision)
 
-[Upwork profile](https://www.upwork.com/freelancers/~0134b914c3ebb81483)
+[LinkedIn](https://www.linkedin.com/in/pulkit-prajapati-34703b34/) · [Upwork](https://www.upwork.com/freelancers/~0134b914c3ebb81483)
