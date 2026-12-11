@@ -6,7 +6,7 @@ Live panoramic video from two (or more) Raspberry Pi cameras, stitched on the Pi
 
 ![Live stitched output](docs/media/stitched_demo.gif)
 
-▶ **Demo video:** [link to video]
+▶ **Demo video:** [stitched_demo_clean.mp4](docs/media/stitched_demo_clean.mp4)
 
 ---
 
@@ -27,7 +27,7 @@ Live panoramic video from two (or more) Raspberry Pi cameras, stitched on the Pi
 
 ## System overview
 
-![System block diagram](docs/media/system_block_diagram.png)
+![System block diagram](docs/media/system_block_diagram.svg)
 
 ## How it works
 
